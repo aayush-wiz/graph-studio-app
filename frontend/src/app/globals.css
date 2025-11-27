@@ -1,0 +1,55 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --app-bg: #111112;
+  --app-text: #f8fafc;
+  --panel-bg: #15161a;
+  --panel-border: #334155; /* slate-700-ish */
+  --menu-bg: #0f1117;
+  --accent-bg: #2b2357;
+  --accent-hover: #3a2f6b;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --app-bg: #ffffff;
+  --app-text: #0f172a; /* slate-900-ish */
+  --panel-bg: #f8fafc;
+  --panel-border: #cbd5e1; /* slate-300-ish */
+  --menu-bg: #ffffff;
+  --accent-bg: #ede9fe; /* indigo-50-ish */
+  --accent-hover: #e0e7ff; /* indigo-100-ish */
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.font-poppins {
+  font-family: var(--font-poppins), sans-serif;
+}
+
+/* Helper classes to make existing layout theme-aware without a big refactor */
+.app-bg { background: var(--app-bg); color: var(--app-text); }
+.panel-bg { background: var(--panel-bg); }
+.panel-border { border-color: var(--panel-border); }
+.menu-bg { background: var(--menu-bg); }
+.accent-bg { background: var(--accent-bg); }
+.accent-hover:hover { background: var(--accent-hover); }
+/* Text color helper bound to theme variable */
+.text-app { color: var(--app-text); }
+
+/* Chat input light theme overrides */
+[data-theme="light"] .chat-input { background: #ffffff; }
+[data-theme="light"] .chat-input textarea { color: #000000; }
+
+/* Global border reset: remove all borders across the app */
+@layer base {
+  *, *::before, *::after {
+    border-width: 0 !important;
+    border-style: none !important;
+    border-color: transparent !important;
+  }
+}

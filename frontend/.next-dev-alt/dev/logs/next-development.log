@@ -1,0 +1,236 @@
+[00:00:01.954] Server  WARN     ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+[00:00:02.253] Server  LOG      ✓ Ready in 1963ms
+[00:00:14.439] Server  LOG      ○ Compiling / ...
+[00:00:34.166] Server  ERROR    ⨯ TypeError: Cannot read properties of undefined (reading 'AST')
+[00:00:37.624] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:04:49.379] Server  ERROR    ⨯ TypeError: Cannot read properties of undefined (reading 'AST')
+[00:04:50.726] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:04:54.366] Server  WARN     ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:04:54.839] Server  WARN     ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:04:56.173] Server  ERROR    ⨯ TypeError: Cannot read properties of undefined (reading 'AST')
+[00:04:56.212] Server  WARN     ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:04:56.904] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:10:48.946] Server  ERROR    ⨯ TypeError: Cannot read properties of undefined (reading 'AST')
+[00:10:49.449] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[07:33:43.515] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[07:33:43.633] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         data-theme="light"
+-                         style={{color-scheme:"light"}}
+                        >
+                  ...
+
+[08:26:39.831] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[08:26:39.970] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         data-theme="light"
+-                         style={{color-scheme:"light"}}
+                        >
+                  ...
+
+[08:34:24.614] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[08:34:24.735] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         data-theme="light"
+-                         style={{color-scheme:"light"}}
+                        >
+                  ...
+
+[08:44:02.761] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[08:58:05.617] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[08:58:14.903] Server  LOG      ○ Compiling /dashboard ...
+[08:58:17.899] Server  WARN     ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[08:58:18.306] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[09:25:32.007] Server  ERROR    ⨯ ./src/components/dashboard/highcharts-plot.tsx:22:1
+Module not found: Can't resolve 'highcharts/modules/gauge'
+  20 | import treemapModule from 'highcharts/modules/treemap'
+  21 | import sunburstModule from 'highcharts/modules/sunburst'
+> 22 | import gaugeModule from 'highcharts/modules/gauge'
+     | ^
+  23 | import solidGaugeModule from 'highcharts/modules/solid-gauge'
+  24 | import funnelModule from 'highcharts/modules/funnel'
+  25 | import pyramidModule from 'highcharts/modules/pyramid'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./src/components/dashboard/chat-panel.tsx
+./src/components/dashboard/graph-dashboard.tsx
+./src/app/dashboard/page.tsx
+[09:25:44.720] Server  ERROR    ⨯ ./src/components/dashboard/highcharts-plot.tsx:22:1
+Module not found: Can't resolve 'highcharts/modules/gauge'
+  20 | import treemapModule from 'highcharts/modules/treemap'
+  21 | import sunburstModule from 'highcharts/modules/sunburst'
+> 22 | import gaugeModule from 'highcharts/modules/gauge'
+     | ^
+  23 | import solidGaugeModule from 'highcharts/modules/solid-gauge'
+  24 | import funnelModule from 'highcharts/modules/funnel'
+  25 | import pyramidModule from 'highcharts/modules/pyramid'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./src/components/dashboard/chat-panel.tsx
+./src/components/dashboard/graph-dashboard.tsx
+./src/app/dashboard/page.tsx
+[09:25:55.312] Server  ERROR    ⨯ ./src/components/dashboard/highcharts-plot.tsx:22:1
+Module not found: Can't resolve 'highcharts/modules/gauge'
+  20 | import treemapModule from 'highcharts/modules/treemap'
+  21 | import sunburstModule from 'highcharts/modules/sunburst'
+> 22 | import gaugeModule from 'highcharts/modules/gauge'
+     | ^
+  23 | import solidGaugeModule from 'highcharts/modules/solid-gauge'
+  24 | import funnelModule from 'highcharts/modules/funnel'
+  25 | import pyramidModule from 'highcharts/modules/pyramid'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./src/components/dashboard/chat-panel.tsx
+./src/components/dashboard/graph-dashboard.tsx
+./src/app/dashboard/page.tsx
+[09:25:59.624] Server  ERROR    ⨯ ./src/components/dashboard/highcharts-plot.tsx:22:1
+Module not found: Can't resolve 'highcharts/modules/gauge'
+  20 | import treemapModule from 'highcharts/modules/treemap'
+  21 | import sunburstModule from 'highcharts/modules/sunburst'
+> 22 | import gaugeModule from 'highcharts/modules/gauge'
+     | ^
+  23 | import solidGaugeModule from 'highcharts/modules/solid-gauge'
+  24 | import funnelModule from 'highcharts/modules/funnel'
+  25 | import pyramidModule from 'highcharts/modules/pyramid'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./src/components/dashboard/chat-panel.tsx
+./src/components/dashboard/graph-dashboard.tsx
+./src/app/dashboard/page.tsx
+[09:26:29.419] Server  ERROR    ⨯ ./src/components/dashboard/highcharts-plot.tsx:22:1
+Module not found: Can't resolve 'highcharts/modules/gauge'
+  20 | import treemapModule from 'highcharts/modules/treemap'
+  21 | import sunburstModule from 'highcharts/modules/sunburst'
+> 22 | import gaugeModule from 'highcharts/modules/gauge'
+     | ^
+  23 | import solidGaugeModule from 'highcharts/modules/solid-gauge'
+  24 | import funnelModule from 'highcharts/modules/funnel'
+  25 | import pyramidModule from 'highcharts/modules/pyramid'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./src/components/dashboard/chat-panel.tsx
+./src/components/dashboard/graph-dashboard.tsx
+./src/app/dashboard/page.tsx
+[09:26:45.181] Server  ERROR    ⨯ ./src/components/dashboard/highcharts-plot.tsx:22:1
+Module not found: Can't resolve 'highcharts/modules/gauge'
+  20 | import treemapModule from 'highcharts/modules/treemap'
+  21 | import sunburstModule from 'highcharts/modules/sunburst'
+> 22 | import gaugeModule from 'highcharts/modules/gauge'
+     | ^
+  23 | import solidGaugeModule from 'highcharts/modules/solid-gauge'
+  24 | import funnelModule from 'highcharts/modules/funnel'
+  25 | import pyramidModule from 'highcharts/modules/pyramid'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./src/components/dashboard/chat-panel.tsx
+./src/components/dashboard/graph-dashboard.tsx
+./src/app/dashboard/page.tsx
+[09:26:56.114] Server  ERROR    ⨯ ./src/components/dashboard/highcharts-plot.tsx:22:1
+Module not found: Can't resolve 'highcharts/modules/gauge'
+  20 | import treemapModule from 'highcharts/modules/treemap'
+  21 | import sunburstModule from 'highcharts/modules/sunburst'
+> 22 | import gaugeModule from 'highcharts/modules/gauge'
+     | ^
+  23 | import solidGaugeModule from 'highcharts/modules/solid-gauge'
+  24 | import funnelModule from 'highcharts/modules/funnel'
+  25 | import pyramidModule from 'highcharts/modules/pyramid'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./src/components/dashboard/chat-panel.tsx
+./src/components/dashboard/graph-dashboard.tsx
+./src/app/dashboard/page.tsx

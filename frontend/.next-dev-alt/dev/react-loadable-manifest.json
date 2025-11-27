@@ -1,0 +1,30 @@
+{
+  "components/dashboard/chat-panel.tsx -> ./highcharts-plot": {
+    "id": "components/dashboard/chat-panel.tsx -> ./highcharts-plot",
+    "files": []
+  },
+  "components/dashboard/graph-dashboard.tsx -> plotly.js-basic-dist": {
+    "id": "components/dashboard/graph-dashboard.tsx -> plotly.js-basic-dist",
+    "files": [
+      "static/chunks/_app-pages-browser_node_modules_plotly_js-basic-dist_plotly-basic_js.js"
+    ]
+  },
+  "components/dashboard/graph-viewer.tsx -> react-plotly.js": {
+    "id": "components/dashboard/graph-viewer.tsx -> react-plotly.js",
+    "files": [
+      "static/chunks/_app-pages-browser_node_modules_react-plotly_js_react-plotly_js.js"
+    ]
+  },
+  "components/dashboard/plot-canvas.tsx -> react-plotly.js": {
+    "id": "components/dashboard/plot-canvas.tsx -> react-plotly.js",
+    "files": [
+      "static/chunks/_app-pages-browser_node_modules_react-plotly_js_react-plotly_js.js"
+    ]
+  },
+  "lib/chart-export.ts -> gifshot": {
+    "id": "lib/chart-export.ts -> gifshot",
+    "files": [
+      "static/chunks/_app-pages-browser_node_modules_gifshot_dist_gifshot_js.js"
+    ]
+  }
+}
